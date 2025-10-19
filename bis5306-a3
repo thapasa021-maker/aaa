@@ -1,0 +1,12 @@
+Documents/
+└── bis5306-a3-yourname/
+    ├── src/
+    │   ├── app.py
+    │   └── routes/user_routes.py
+    ├── tests/test_app.py
+    ├── Dockerfile
+    ├── requirements.txt
+    ├── .github/workflows/ci.yml
+    ├── slides.pptx
+    ├── ai_use_statement.txt
+    └── README.md
